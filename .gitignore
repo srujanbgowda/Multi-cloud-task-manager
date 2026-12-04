@@ -1,1 +1,14 @@
 eks-policy-backup.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Database
+tasks.db
+
+# AWS configuration and policy files
+ecr-policy.json
+trust-policy.json
+eks-policy-backup.json
