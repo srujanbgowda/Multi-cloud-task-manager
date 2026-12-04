@@ -40,10 +40,11 @@ jobs:
           for key in ["sub", "aud", "repository", "repository_id", "repository_owner_id", "ref"]:
               print(f"{key}: {claims.get(key)}")
           '
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+
 
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@v4
+        uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
           aws-region: ${{ vars.AWS_REGION }}
